@@ -1,0 +1,15 @@
+{
+  "name": "calculadora-com-m-ltiplas-funcionalidades-e-testes",
+  "version": "1.0.0",
+  "description": "Neste repositório será realizado a construção de um arquivo JavaScript (calculadora.js) contendo as funções da calculadora. Um arquivo de testes (calculadora.test.js) utilizando Jest para testar todas as funções.",
+  "main": "calculadora.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
+}
